@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>暖巷咖啡</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="暖巷咖啡首页">
+        <span class="brand-mark">暖</span>
+        <span>暖巷咖啡</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#specials">今日推荐</a>
+        <a href="#menu">菜单</a>
+        <a href="#visit">到店</a>
+      </nav>
+      <a class="nav-action" href="#reserve">预约座位</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img
+          class="hero-image"
+          src="assets/cozy-cafe-hero.png"
+          alt="暖色晨光中的咖啡店吧台，桌上摆着拿铁、糕点和绿植"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">每天 08:00 - 22:00</p>
+          <h1>暖巷咖啡</h1>
+          <p class="hero-copy">
+            把慢一点的清晨、刚烤好的甜点和一杯温热拿铁，留在街角的小店里。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">查看菜单</a>
+            <a class="button ghost" href="#visit">找到我们</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="notice-band" aria-label="店内提示">
+        <span>手冲豆每周三更新</span>
+        <span>下午茶套餐 14:00 开始</span>
+        <span>宠物友好露台开放中</span>
+      </section>
+
+      <section class="section intro" id="specials">
+        <div class="section-heading">
+          <p class="eyebrow">Today</p>
+          <h2>今日的温柔从这里开始</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card highlight-card">
+            <p class="card-kicker">本周主推</p>
+            <h3>榛果云朵拿铁</h3>
+            <p>
+              双份浓缩、烘烤榛果糖浆和轻盈奶泡，尾韵有一点焦糖香。
+            </p>
+            <span class="price">￥32</span>
+          </article>
+          <article class="feature-card">
+            <p class="card-kicker">新鲜出炉</p>
+            <h3>海盐可颂</h3>
+            <p>外层酥脆，里面柔软，适合配中深烘美式。</p>
+            <span class="price">￥24</span>
+          </article>
+          <article class="feature-card">
+            <p class="card-kicker">安静角落</p>
+            <h3>窗边阅读位</h3>
+            <p>午后光线最柔和，配备插座和小台灯。</p>
+            <span class="price">限 6 席</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section atmosphere">
+        <div class="atmosphere-copy">
+          <p class="eyebrow">Warm Corner</p>
+          <h2>像朋友家客厅一样放松</h2>
+          <p>
+            胡桃木桌面、亚麻窗帘和低声播放的黑胶，让店里的每个角落都适合短暂停留。你可以带一本书，也可以只带一点空白时间。
+          </p>
+        </div>
+        <div class="mood-panel" aria-label="店内氛围">
+          <div>
+            <strong>32</strong>
+            <span>个座位</span>
+          </div>
+          <div>
+            <strong>6</strong>
+            <span>款手冲豆</span>
+          </div>
+          <div>
+            <strong>18</strong>
+            <span>种甜点</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Menu</p>
+          <h2>小店菜单</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-column">
+            <h3>咖啡</h3>
+            <ul>
+              <li><span>橙花冷萃</span><b>￥30</b></li>
+              <li><span>燕麦桂皮拿铁</span><b>￥31</b></li>
+              <li><span>焦糖海盐澳白</span><b>￥33</b></li>
+              <li><span>哥伦比亚手冲</span><b>￥38</b></li>
+            </ul>
+          </article>
+          <article class="menu-column">
+            <h3>甜点</h3>
+            <ul>
+              <li><span>栗子巴斯克</span><b>￥36</b></li>
+              <li><span>莓果奶油司康</span><b>￥22</b></li>
+              <li><span>黑巧布朗尼</span><b>￥26</b></li>
+              <li><span>开心果千层</span><b>￥42</b></li>
+            </ul>
+          </article>
+          <article class="menu-column">
+            <h3>轻食</h3>
+            <ul>
+              <li><span>烟熏鸡肉贝果</span><b>￥39</b></li>
+              <li><span>番茄罗勒三明治</span><b>￥34</b></li>
+              <li><span>南瓜浓汤</span><b>￥28</b></li>
+              <li><span>烤蘑菇开放吐司</span><b>￥36</b></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit-section" id="visit">
+        <div class="visit-copy">
+          <p class="eyebrow">Visit Us</p>
+          <h2>在街角，等一杯刚好的咖啡</h2>
+          <p>上海市梧桐路 27 号，靠近青苔巷。地铁 9 号线步行 6 分钟。</p>
+          <div class="map-card" aria-label="暖巷咖啡地址地图">
+            <div class="map-grid" aria-hidden="true">
+              <span class="map-block block-one"></span>
+              <span class="map-block block-two"></span>
+              <span class="map-block block-three"></span>
+              <span class="map-block block-four"></span>
+              <span class="road road-main"></span>
+              <span class="road road-cross"></span>
+              <span class="road road-small-one"></span>
+              <span class="road road-small-two"></span>
+              <span class="road road-small-three"></span>
+              <span class="road road-small-four"></span>
+              <span class="metro-line"></span>
+              <span class="map-label label-main">梧桐路</span>
+              <span class="map-label label-cross">青苔巷</span>
+              <span class="map-label label-north">桂花街</span>
+              <span class="map-label label-south">晨光弄</span>
+              <span class="map-label label-metro">9号线 出口</span>
+              <span class="map-pin"><span>暖</span></span>
+            </div>
+            <div class="map-details">
+              <strong>暖巷咖啡</strong>
+              <span>上海市梧桐路 27 号</span>
+              <span>青苔巷路口向东 80 米</span>
+              <span>周边道路：梧桐路、青苔巷、桂花街、晨光弄</span>
+            </div>
+            <div class="map-tags">
+              <span>地铁 9 号线</span>
+              <span>步行 6 分钟</span>
+              <span>露台入口</span>
+            </div>
+          </div>
+        </div>
+        <form class="reserve-form" id="reserve">
+          <h3>预约座位</h3>
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="你的名字" />
+          </label>
+          <label>
+            到店时间
+            <input type="datetime-local" name="time" />
+          </label>
+          <label>
+            人数
+            <select name="guests">
+              <option>1 人</option>
+              <option>2 人</option>
+              <option>3-4 人</option>
+              <option>5 人以上</option>
+            </select>
+          </label>
+          <button type="submit">发送预约</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>暖巷咖啡</span>
+      <span>hello@warmalley.cafe</span>
+      <span>021-8800-2717</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
